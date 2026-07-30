@@ -14,17 +14,17 @@
 
 ---
 
-## <img src="https://raw.githubusercontent.com/nicepage/nicepage/master/images/giphy-1.gif" width="28"> **About Me**
+## 🧐 **About Me**
 
-✔ **Junior QA Engineer** — 1.4+ года ручного тестирования веб-сервисов и REST API  
-✔ **Анализирую требования**, пишу тест-кейсы, нахожу дефекты, проверяю корректность данных  
-✔ **Стек:** Postman, Swagger, PostgreSQL, Python, Linux, DevTools, Charles Proxy, Jira, Git  
-✔ Выпускник **Школы 21** (Сбер)  
-✔ Люблю автоматизацию, порядок и чистоту в баг-репортах
+🔍 **Junior QA Engineer** — 1.4+ года ручного тестирования веб-сервисов и REST API  
+📝 **Анализирую требования**, пишу тест-кейсы, нахожу дефекты, проверяю корректность данных  
+🛠 **Стек:** Postman, Swagger, PostgreSQL, Python, Linux, DevTools, Charles Proxy, Jira, Git  
+🎓 Выпускник **Школы 21** (Сбер)  
+💡 Люблю автоматизацию, порядок и чистоту в баг-репортах
 
 ---
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28"> **Tech Stack**
+## 🛠️ **Tech Stack**
 
 <table align="center">
   <tr>
@@ -75,7 +75,7 @@
 
 ---
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="28"> **Experience**
+## 💼 **Experience**
 
 ```mermaid
 timeline
@@ -108,7 +108,7 @@ timeline
 
 ---
 
-## <img src="https://media.giphy.com/media/RbDKaczqWovIugyJmW/giphy.gif" width="28"> **GitHub Analytics**
+## 📈 **GitHub Analytics**
 
 <p align="center">
   <a href="https://github.com/amekxd3ku">
@@ -118,12 +118,12 @@ timeline
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amekxd3ku&theme=tokyonight&hide_border=true" width="72%" />
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=amekxd3ku&theme=tokyonight&hide_border=true" width="72%" />
 </p>
 
 ---
 
-## <img src="https://media.giphy.com/media/KzJkzjggfGN5Py6nkT/giphy.gif" width="28"> **Projects**
+## 📂 **Projects**
 
 <p align="center">
   <a href="https://github.com/amekxd3ku/lft_project">
@@ -139,7 +139,7 @@ timeline
 
 ---
 
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="28"> **Connect with Me**
+## 📫 **Connect with Me**
 
 <p align="center">
   <a href="mailto:murat_makaev@mail.ru">
