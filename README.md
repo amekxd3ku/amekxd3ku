@@ -112,8 +112,8 @@ timeline
 
 <p align="center">
   <a href="https://github.com/amekxd3ku">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=amekxd3ku&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amekxd3ku&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+    <img height="180em" src="https://gh-readme-stats.vercel.app/api?username=amekxd3ku&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
+    <img height="180em" src="https://gh-readme-stats.vercel.app/api/top-langs/?username=amekxd3ku&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
   </a>
 </p>
 
@@ -127,13 +127,13 @@ timeline
 
 <p align="center">
   <a href="https://github.com/amekxd3ku/lft_project">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=amekxd3ku&repo=lft_project&theme=tokyonight&show_owner=true&hide_border=true" />
+    <img width="400" src="https://gh-readme-stats.vercel.app/api/pin/?username=amekxd3ku&repo=lft_project&theme=tokyonight&show_owner=true&hide_border=true" />
   </a>
   <a href="https://github.com/amekxd3ku/Seraphina">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=amekxd3ku&repo=Seraphina&theme=tokyonight&show_owner=true&hide_border=true" />
+    <img width="400" src="https://gh-readme-stats.vercel.app/api/pin/?username=amekxd3ku&repo=Seraphina&theme=tokyonight&show_owner=true&hide_border=true" />
   </a>
   <a href="https://github.com/amekxd3ku/trueconf_qa">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=amekxd3ku&repo=trueconf_qa&theme=tokyonight&show_owner=true&hide_border=true" />
+    <img width="400" src="https://gh-readme-stats.vercel.app/api/pin/?username=amekxd3ku&repo=trueconf_qa&theme=tokyonight&show_owner=true&hide_border=true" />
   </a>
 </p>
 
